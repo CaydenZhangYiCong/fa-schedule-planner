@@ -1,0 +1,6 @@
+{
+  "name": "AI Schedule Planner",
+  "description": "A sleek, responsive landing page for the AI Schedule Planner Telegram bot, helping polytechnic students balance academics and athletic commitments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
